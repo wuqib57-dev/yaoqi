@@ -18,6 +18,7 @@
 需要 macOS 14 或更新版本，以及提供 Swift 6 的 Xcode 或 Command Line Tools。可以用 `swift --version` 查看当前工具链。
 
 ```sh
+cd ~/Documents
 git clone https://github.com/wuqib57-dev/yaoqi.git
 cd yaoqi
 ./scripts/build-app.sh
@@ -42,6 +43,8 @@ open "dist/钥契 0.5 预览.app"
 ```
 
 自检使用独立的合成凭证和模拟服务，覆盖钥匙串读回、旧条目迁移、认证与授权撤销，并在完成后清理测试钥匙串条目。外部 Agent 接入、真实服务联调和正式签名后的覆盖安装仍待验收。 [迁移与签名验收细节](docs/keychain-upgrades.md)
+
+如果在 `/tmp` 下构建时遇到 `sandbox-exec` 无法启动测试客户端，请把仓库放到用户目录后重建。
 
 ## 许可证
 
